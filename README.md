@@ -1,3 +1,24 @@
+# Day 1
+
+```kotlin
+fun main() {
+    File("/Users/Giorgi_Shalvashvili/IdeaProjects/untitled/src/input")
+        .readLines()
+        .map { it.toInt() }.fold(
+            mutableMapOf<Int, Int>(), operation = { acc, value ->
+                acc[value] = acc.getOrDefault(value, 0) + 1
+                acc
+            })
+        .toList()
+        .sortedBy { it.second }
+        .take(3)
+        .map { it.first }
+        .reduce { acc, pair -> acc * pair }
+        .println()
+}
+```
+
+
 # advent-of-code-kotlin-2026
 
 Welcome to the Advent of Code[^aoc] Kotlin project created by [shalva97][github] using the [Advent of Code Kotlin Template][template] delivered by JetBrains.
