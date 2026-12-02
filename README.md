@@ -18,6 +18,27 @@ fun main() {
 }
 ```
 
+# Day 2
+
+```kotlin
+val map = "roygbv".repeat(1000)
+val program = "yyyyrooroogoyorgvgggvryrrrgoggrrgrrgvrgr..."
+
+fun main() {
+    var currentPosition = 0
+    program.forEach {
+        currentPosition = map.indexOf(it, currentPosition + 1)
+    }
+    println(currentPosition)
+
+}
+
+fun main2() {
+    program.length.times(6).minus(5)
+        .println()
+}
+
+```
 
 # advent-of-code-kotlin-2026
 
